@@ -1,0 +1,11 @@
+{
+  "name": "UDN System Manager",
+  "short_name": "UDN ERP",
+  "description": "UDN Graphic & Printing ERP System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": []
+}
