@@ -1,0 +1,6 @@
+{
+  "name": "UDN Graphic & Printing ERP",
+  "description": "A complete, professional cloud-based ERP system for UDN Graphic & Printing, featuring real-time synchronization, financial management, raw material tracking, product/service administration, customer ledger, job entry with overpayment credit management, A6 invoicing, reporting charts, and activity logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
